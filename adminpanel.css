@@ -1,0 +1,135 @@
+/* GENERAL RESET */
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #d1dcf0;
+}
+ 
+/* TITLE */
+.title h1 {
+    text-align: center;
+    font-size: 35px;
+    position: relative;
+    top: 30px;
+    letter-spacing: 2px;
+}
+ 
+/* SECTION HEADINGS */
+.text h3,
+.Text h1 {
+    text-align: center;
+    position: relative;
+    top: 60px;
+    background-color: #124299;
+    color: white;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 30px;
+    width: 100%;
+    margin: 0;
+    padding: 5px;
+}
+ 
+/* NAVIGATION INPUT */
+.input {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    background-color: #124299;
+    justify-content: center;
+    border-radius: 5px;
+    gap: 6px;
+    font-size: 25px;
+    position: relative;
+    top: 40px;
+}
+ 
+/* NAV LINKS */
+.input a {
+    text-decoration: none;
+    color: white;
+}
+ 
+/* BUTTON STYLE */
+.value {
+    background-color: transparent;
+    border: none;
+    padding: 10px;
+    color: white;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: all 0.2s ease;
+}
+ 
+.value:hover,
+.value:focus {
+    background-color: #99ccff;
+    width: 120px;
+}
+ 
+.value:focus,
+.value:active {
+    background-color: #0C2852;
+    outline: none;
+}
+ 
+.value svg {
+    width: 15px;
+}
+ 
+/* CARD FIXES */
+.card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+ 
+.card:hover {
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    transform: scale(1.03);
+}
+ 
+/* CARD CONTENT */
+.card-title {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 25px;
+}
+ 
+.card-text {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 15px;
+}
+ 
+/* CARD BUTTON */
+.card button {
+    background-color: #0C2852;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    width: 100px;
+    padding: 7px;
+    margin-top: 10px;
+}
+ 
+.card button:hover {
+    background-color: #007bb6;
+}
+ 
+/* WATCH SECTION BACKGROUND */
+.back {
+    background-image: url(back2.avif);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 600px;
+    margin: 0;
+    padding: 0;
+    position: relative;
+    bottom: 210px;
+}
+ 
+/* FIXES FOR BOOTSTRAP ROW (OVERRIDE BAD GAP) */
+.row {
+    gap: 0 !important; /* Ensure Bootstrap handles spacing with g-4 */
+    margin: 0 !important;
+    padding: 0 !important;
+}
